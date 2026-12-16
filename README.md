@@ -4,7 +4,7 @@ I’m a software engineer and game developer based in Akure, Nigeria, with **4+ 
 
 Since 2025, I’ve been **Co-Founder, CTO and Game Developer at [The Elites](https://the-elites257.itch.io)**. I lead engine architecture, WebGL shader development, real-time networking and infrastructure. Our games in development include *Echoes in the Hall* and *Moremi*.
 
-[Résumé](https://docs.google.com/document/d/1oM_2Xg7RD5iM-4crGHx0vOAuoh_iOeZIhMQVlQ9yejE/view) · [Email](mailto:ifeadeniyi8@gmail.com) · [X](https://x.com/DeathstormG) · [Instagram](https://instagram.com/_lum_calm_user)
+[Portfolio](https://ifeportfolio-cyan.vercel.app/) · [Résumé](https://docs.google.com/document/d/1oM_2Xg7RD5iM-4crGHx0vOAuoh_iOeZIhMQVlQ9yejE/view) · [Email](mailto:ifeadeniyi8@gmail.com) · [X](https://x.com/DeathstormG) · [Instagram](https://instagram.com/_lum_calm_user)
 
 ## Selected projects
 
