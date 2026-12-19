@@ -21,7 +21,7 @@ Since 2025, I’ve been **Co-Founder, CTO and Game Developer at [The Elites](htt
 ## Tools I use
 
 - **Web** — TypeScript, React, Next.js, NestJS, PHP, Laravel, PostgreSQL, MySQL
-- **Games** — WebGL, shaders, engine architecture and real-time networking
+- **Games** — mixamo, Godot, huayan3d, modddif, nilooy engine architecture and real-time networking
 - **Language models** — Python, PyTorch, Transformers, Doccano and Streamlit
 - **Infrastructure** — Docker, Supabase, Cloudflare R2 and Git
 
